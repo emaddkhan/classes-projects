@@ -16,7 +16,7 @@ My earliest projects, built during classes in 2024 by [Emad Khan](https://github
 | `practice`, `react file`, `react project portal`, `Blog-Portal-App` | Small class exercises and experiments |
 
 ## Author
-**Emad Khan** — [GitHub](https://github.com/emaddkhan) · [LinkedIn](https://www.linkedin.com/in/emad-khan-38046329b/)
+**Emad Khan** — [GitHub](https://github.com/emaddkhan) · [LinkedIn](https://www.linkedin.com/in/emaddkhan/)
 
 ---
 **Portfolio:** [emaddkhan.vercel.app](https://emaddkhan.vercel.app) — Emad Khan, Frontend & React Developer
