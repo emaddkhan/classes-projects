@@ -17,3 +17,6 @@ My earliest projects, built during classes in 2024 by [Emad Khan](https://github
 
 ## Author
 **Emad Khan** — [GitHub](https://github.com/emaddkhan) · [LinkedIn](https://www.linkedin.com/in/emad-khan-38046329b/)
+
+---
+**Portfolio:** [emaddkhan.vercel.app](https://emaddkhan.vercel.app) — Emad Khan, Frontend & React Developer
